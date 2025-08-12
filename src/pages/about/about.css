@@ -1,0 +1,114 @@
+.Acontainer,.ourA{
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+}
+.Ahome{
+    background: url(../../assets/Aimages/Abg.jpeg)no-repeat center/cover;
+    width: 100%;
+    text-align: center;
+    color: white;
+    opacity: 80%;
+    padding: 2%;
+    font-size: 24px
+}
+.ourA{
+    display: flex;
+    padding: 2% 0%;
+    margin: auto;
+    width: 100%;
+}
+.ourA1{
+    width: 1500px;
+        display: flex;
+    padding: 2% 0%;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.atxts{
+    justify-content: left;
+    margin-left: 5%;
+}
+.atxts p{
+    margin-top: -4%;
+}
+.Atext1 h2{
+    font-size: 64px;
+}
+.abox,.ossp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.ASimg img{
+    width: 100%;
+}
+.Achoose{
+    background: #F9FAFB;
+}
+.abox1,.abox2{
+    background: white;
+    flex-direction: column;
+    padding: 2%;
+}
+.Achoose1{
+    background: white;
+}
+.abox2{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   padding: 2%;
+}
+.abox2 .Bi2{
+    margin-left: -5px;
+}
+.cont5A{
+    padding: 2%;
+}
+.boxs5A{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+}
+.BA{
+    width: 400px;
+    background:#F9FAFB;
+    border-radius: 6px;
+    padding: 1%;
+}
+.strats1,.strats2{
+    width: 12000px;
+    display: flex ;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.strats2{
+    margin-top: 1%;
+}
+.sb1{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 10px;
+}
+.sb1 i{
+    color: #FFBE03;
+}
+.statb{
+display: grid;
+grid-template-columns: repeat(2,1fr);
+}
+.statbox{
+    width: 600px;
+    padding: 30px;
+    border-radius: 6px;
+    background: white;
+}

@@ -1,0 +1,75 @@
+.head{
+    background: url(../../assets/images/Global.jpg)no-repeat center/cover;
+    width: 100%;
+    height: 400px;
+    opacity: 85%;
+}
+.text1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.text1 h1{
+    text-transform: capitalize;
+    font-weight: bold;
+     padding-top:10px ;
+    width:20%;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+}
+.text1 h1 span{
+    color: hsla(46, 98%, 51%, 0.938);
+}
+.text1 p{
+    width: 50%;
+    font-size: 1.2rem;
+    margin-top: -2%;
+}
+.btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+button{
+    width: 14% ;
+    height: 52px;
+    border: none;
+    border-radius: 6px;
+    text-transform: capitalize;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.get{
+   color: white;
+   background: hsl(12, 59%, 19%);
+}
+.text2{
+    background-color: #351C15;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    padding: .1%;
+}
+.trackdetails{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background: linear-gradient(270deg,#351C15,#4A2A1F);
+    color: white;
+    padding: .1%;
+}
+.box{
+    text-align: center;
+    text-transform: capitalize; 
+}
+.box h3{
+     font-size: 1.3rem; 
+}
+.box p{
+    margin-top: -15px;
+}

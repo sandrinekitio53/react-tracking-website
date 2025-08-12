@@ -1,0 +1,135 @@
+.Scontainer,.schoose,.partn{
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+}
+.Shome{
+    background: url(../../assets/Simages/Shome.jpg)no-repeat center/cover;
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 2%;
+    font-size: 24px;
+}
+.numb{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    gap: 150px;
+}
+.num1 h1{
+    font-size: 42px;
+    color:#351C15;
+}
+.num1 p{
+    text-transform: capitalize;
+    margin-top: -20%;
+    font-size: 24px;
+}
+.ourS{
+    display: flex;
+    padding: 2% 0%;
+    justify-content: space-evenly;
+    width: 100%;
+    gap: 5%;
+    background: #F9FAFB;
+}
+.ourS1{
+    width: 1500px;
+        display: flex;
+    padding: 2% 0%;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.stxts{
+    justify-content: left;
+    margin-left: 5%;
+}
+.Stext1 h2{
+    font-size: 64px;
+}
+.sbox,.ossp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.stxts p{
+    margin-top: -4%;
+}
+.OSS,.partner,.addservices,.choose{
+    text-align: center;
+    padding: 2%;
+}
+.OSS1,.part,.AS,.boxchoose,.blochoose1{
+    display:flex ;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: right;
+    gap: 35px;
+}
+.ossbox{
+    width: 350px;
+    text-align: left;
+    padding: 2%;
+    background: #F9FAFB;
+    border-radius: 6px;
+}
+.ossb img{
+    width: 250px;
+}
+.ossp{
+    margin-top: -10%;
+}
+.ossp i{
+    color: #FFBE03;
+}
+.part img{
+    width: 58px;
+}
+.part{
+    gap: 92px;
+    padding: 1%;
+}
+.AS,.boxchoose,.blochoose1{
+    text-align: left;
+}
+.AS1{
+    width: 400px;
+    padding: 30px;
+    border-radius: 6px;
+    background: #F9FAFB;
+}
+.choose,.partner{
+ 
+    width: 100%;
+    background: linear-gradient(130deg,#F9FAFB,#FFFFFF);
+}
+.schoose{
+    width: 50%;
+}
+.cho1{
+    width: 500px;
+    padding: 30px;
+    box-shadow: 0 0 3px black;
+    border-radius: 6px;
+     background: hsla(0, 0%, 100%, 10);
+}
+.blochoose1{
+    margin-top: 2%;
+}
+.sfoot1{
+    background: #351C15;
+    color: white;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+/* .sfo{
+
+} */

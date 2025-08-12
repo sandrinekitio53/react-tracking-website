@@ -1,0 +1,60 @@
+.cont5{
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+     background:linear-gradient(180deg,#F9FAFB,#FFFFFF);
+}
+.boxs5,.profile{
+    display: flex;
+    align-content: center;
+    justify-content: space-evenly;
+    margin: auto;
+      gap: 5%;
+}
+.cont5 .box5,.box6{
+       background: white;
+    align-items: center;
+    text-align: center;
+    text-align: left;
+    border-radius: 8px;
+    width: 390px;
+    padding: 2%;
+    box-shadow: 2px 6px 5px 3px #ccc;
+}
+.protext{
+    text-transform: capitalize;
+}
+.protext p{
+   margin-top: -5%; 
+}
+.profile img{
+    width: 90px;
+    height: 90px;
+}
+.stars{
+    text-align: left;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    margin-left: 3%;
+}
+.stars i{
+    color: #FACC15;
+    font-size: 24px;
+}
+#p5{
+    margin-left: 3%;
+}
+.box6{
+   text-align: center;
+   width: 300px;
+   margin-top: 50px;
+   padding: 1%;
+   align-items: center;
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   margin-bottom: 10px;
+}
